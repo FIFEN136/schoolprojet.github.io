@@ -1,0 +1,103 @@
+
+
+form {
+  max-width: 500px;
+  margin: 60px auto;
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #1e293b;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1em;
+  transition: all 0.3s ease;
+  background-color: #f9fafb;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #0ea5e9;
+  box-shadow: 0 0 8px rgba(14, 165, 233, 0.4);
+  background-color: #7a80b6;
+}
+
+/* Style du bouton envoyer */
+form input[type="submit"] {
+  background-color: #0ea5e9;
+  color: #114a95;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+form input[type="submit"]:hover {
+  background-color: #0284c7;
+  transform: scale(1.05);
+}
+
+
+form {
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.field input.erreur { border: 2px solid #c00; }
+.message { min-height: 1.2em; font-size: 0.95rem; color: #c00; }
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+confirmation {
+            display: none;
+            margin-top: 20px;
+            color: green;
+}
+.tnt {
+    display: flex; /* Utilise Flexbox pour aligner le bouton et le message */
+    flex-direction: column; /* Aligne les éléments verticalement */
+    align-items: center; /* Centre les éléments horizontalement */
+    margin: 20px; /* Ajoute une marge autour du conteneur */
+    padding: 20px; /* Ajoute un peu de rembourrage interne */
+    border: 1px solid #0c4f7c; /* Bordure grise autour du conteneur */
+    border-radius: 8px; /* Coins arrondis */
+    background-color: #4071d3; /* Couleur de fond claire */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Ombre légère */
+    text-decoration-color: #0b3f7f;
+}
+
+
+.submit{
+  background-color: #0284c7;
+  
+}

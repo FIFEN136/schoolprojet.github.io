@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>procus</title>
+    <link href="cv.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+  </head>
+  <body>  
+  <header> 
+    <div class="site-logo">
+      <img src="ttpe.png" alt="logo" class="logo">
+      <div class="site-logo-text">
+        <h1>Sorbonne-Paris-Nord</h1>
+      </div>
+</div>
+<div class="site-navigation">
+  <nav class="site-navigation text-right ml-auto d-none d-lg-block" role="navigation">
+  <ul class="site-menu main-menu js-clone-nav ml-auto">
+      <li><a href="index.html" class="nav-link">Acceuil</a></li>
+      <li><a href="cv.html" class="nav-link">Mon CV</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</header>
+
+<main>
+  
+
+<section class="table-section">
+      <h2>Informations personnelles</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Nom</th>
+            <th>Prénom</th>
+            <th>Profil</th>
+            <th>Objectif</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>FIFEN NJOYA</td>
+            <td>MATHIEU</td>
+            <td>Étudiant en BUT Informatique</td>
+            <td>Après acquisition de la formation, je souhaite travailler dans une entreprise de développement web ou dans une entreprise de développement de logiciels.</td>
+         <td>Je suis passionné par l'informatique et les nouvelles technologies. J'aime apprendre de nouvelles compétences et relever des défis. Mon objectif est de devenir un professionnel compétent dans le domaine de l'informatique</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+ 
+  </section>
+  <section class="hero">
+      <div class="overlay" style="background-image: url('imag1.jpg');">
+        <div class="container">
+          <h1><strong>Visitez le Site </strong></h1>
+          <p><a href="https://www.univ-spn.fr/" class="btn">univ-paris13</a></p>
+        </div>
+      </div>
+    </section>
+  
+</main>
+
+    <footer>
+      <p>© <span id="annee"></span> NJOYA-Sorbonne-Paris-Nord</p>
+      <p>By FIFEN MATHIEU — BUT Informatique.univ-Villetaneuse</p>
+            <h3>Horloge en direct</h3>
+<p id="horloge">--:--:--</p>
+    </footer>>
+    <script>
+   
+    document.getElementById("annee").textContent = new Date().getFullYear();
+  </script>
+  </body>
+</html>
